@@ -23,7 +23,7 @@
     - ペアリングテスト（ParingController）
     - コントローラーのボタン入力テスト（TestControllerButtons）
     - コントローラーのスティック入力テスト（TestControllerSticks）
-- ユーティリティプラグイン
+- [ユーティリティプラグイン](https://github.com/Almtr/joycontrol-plugins/wiki/%E3%83%A6%E3%83%BC%E3%83%86%E3%82%A3%E3%83%AA%E3%83%86%E3%82%A3%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3)
     - Aボタン連打（RepeatA）
     - 簡易マクロ（SimpleMacro）
 - [ポケモンソード・シールドプラグイン](https://github.com/Almtr/joycontrol-plugins/wiki/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%89%E3%83%BB%E3%82%B7%E3%83%BC%E3%83%AB%E3%83%89%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3)
