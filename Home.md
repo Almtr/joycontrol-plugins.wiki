@@ -2,10 +2,10 @@
 
 - Sample Plugins
     - SamplePlugin
-- Test Plugins
+- [Test Plugins](https://github.com/Almtr/joycontrol-plugins/wiki/Test-Plugins)
     - ParingController
-    - TestControllerButtons
-    - TestControllerSticks
+    - [TestControllerButtons](https://github.com/Almtr/joycontrol-plugins/wiki/Test-Plugins#testcontrollerbuttons)
+    - [TestControllerSticks](https://github.com/Almtr/joycontrol-plugins/wiki/Test-Plugins#testcontrollersticks)
 - [Utility Plugins](https://github.com/Almtr/joycontrol-plugins/wiki/Utility-Plugins)
     - [RepeatA](https://github.com/Almtr/joycontrol-plugins/wiki/Utility-Plugins#repeata)
     - [SimpleMacro](https://github.com/Almtr/joycontrol-plugins/wiki/Utility-Plugins#simplemacro)
