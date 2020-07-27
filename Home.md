@@ -19,10 +19,10 @@
 
 - サンプルプラグイン
     - サンプル（SamplePlugin）
-- テスト用プラグイン
+- [テスト用プラグイン](https://github.com/Almtr/joycontrol-plugins/wiki/%E3%83%86%E3%82%B9%E3%83%88%E7%94%A8%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3)
     - ペアリングテスト（ParingController）
-    - コントローラーのボタン入力テスト（TestControllerButtons）
-    - コントローラーのスティック入力テスト（TestControllerSticks）
+    - [コントローラーのボタン入力テスト（TestControllerButtons）](https://github.com/Almtr/joycontrol-plugins/wiki/%E3%83%86%E3%82%B9%E3%83%88%E7%94%A8%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3#%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9%E3%83%BC%E3%81%AE%E3%83%9C%E3%82%BF%E3%83%B3%E5%85%A5%E5%8A%9B%E3%83%86%E3%82%B9%E3%83%88testcontrollerbuttons)
+    - [コントローラーのスティック入力テスト（TestControllerSticks）](https://github.com/Almtr/joycontrol-plugins/wiki/%E3%83%86%E3%82%B9%E3%83%88%E7%94%A8%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3#%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9%E3%83%BC%E3%81%AE%E3%82%B9%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E5%85%A5%E5%8A%9B%E3%83%86%E3%82%B9%E3%83%88testcontrollersticks)
 - [ユーティリティプラグイン](https://github.com/Almtr/joycontrol-plugins/wiki/%E3%83%A6%E3%83%BC%E3%83%86%E3%82%A3%E3%83%AA%E3%83%86%E3%82%A3%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3)
     - [Aボタン連打（RepeatA）](https://github.com/Almtr/joycontrol-plugins/wiki/%E3%83%A6%E3%83%BC%E3%83%86%E3%82%A3%E3%83%AA%E3%83%86%E3%82%A3%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3#a%E3%83%9C%E3%82%BF%E3%83%B3%E9%80%A3%E6%89%93repeata)
     - [簡易マクロ（SimpleMacro）](https://github.com/Almtr/joycontrol-plugins/wiki/%E3%83%A6%E3%83%BC%E3%83%86%E3%82%A3%E3%83%AA%E3%83%86%E3%82%A3%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3#%E7%B0%A1%E6%98%93%E3%83%9E%E3%82%AF%E3%83%ADsimplemacro)
