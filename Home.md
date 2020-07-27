@@ -6,9 +6,9 @@
     - ParingController
     - TestControllerButtons
     - TestControllerSticks
-- Utility Plugins
-    - RepeatA
-    - SimpleMacro
+- [Utility Plugins](https://github.com/Almtr/joycontrol-plugins/wiki/Utility-Plugins)
+    - [RepeatA](https://github.com/Almtr/joycontrol-plugins/wiki/Utility-Plugins#repeata)
+    - [SimpleMacro](https://github.com/Almtr/joycontrol-plugins/wiki/Utility-Plugins#simplemacro)
 - [Pokemon Sword and Shield Plugins](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins)
     - [HatchEggs](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#hatcheggs-plugin)
     - [LoopBattleTower](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#loopbattletower-plugin)
