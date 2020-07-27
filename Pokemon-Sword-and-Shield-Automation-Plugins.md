@@ -1,16 +1,14 @@
-# Pokemon Sword and Shield Automation Plugins
-
-## HatchEggs Plugin
+# HatchEggs Plugin
 
 This plugin can automatically hatch up to max 960 eggs.
 
-### Requirements:
+## Requirements:
 
 - Upgreded Rotom Bike
 - Oval Charm
 - Pokemon with "Flame Body" (Coalossal, Chandelure, etc.)
 
-### Usage:
+## Usage:
 
 1. Move "POKEMON" menu icon to the upper left.
 1. Disconnect from the Internet.
@@ -32,11 +30,11 @@ $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon
 About the "egg cycle", please see [here](https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_base_Egg_cycles).
 
 
-## ReleasePokemons Plugin
+# ReleasePokemons Plugin
 
 This plugin can release 30 Pokemon automatically.
 
-### Usage:
+## Usage:
 
 1. Open the box with 30 Pokemons you want to release.
 1. Run the script.
@@ -45,11 +43,11 @@ This plugin can release 30 Pokemon automatically.
 $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/ReleasePokemons.py
 ```
 
-## LoopTournament Plugin
+# LoopTournament Plugin
 
 This plugin can win the "Champion Tournaments" automatically.
 
-### Usage:
+## Usage:
 
 1. Have a Pokemon with one move (e.g. Zacian who only learns "Iron Head").
 1. Go to the reception of Shoot Stadium.
@@ -59,15 +57,15 @@ This plugin can win the "Champion Tournaments" automatically.
 $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/LoopTournament.py
 ```
 
-### Reference:
+## Reference:
 
 - http://niwaka-syndrome.blog.jp/archives/20509394.html (Japanese)
 
-## LoopBattleTower Plugin
+# LoopBattleTower Plugin
 
 This plugin can win the "Battle Tower" automatically.
 
-### Usage:
+## Usage:
 
 1. Rent a team for the battle tower (TEAM ID: 0000-0006-15Y4-3R).
 1. Join the single battle with the team you rented.
@@ -77,7 +75,7 @@ This plugin can win the "Battle Tower" automatically.
 $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/LoopBattleTower.py
 ```
 
-### References:
+## References:
 
 - https://twitter.com/satoon_sugar/status/1208248084653674496 (Japanese)
 - https://twitter.com/satoon_sugar/status/1208253657470226432 (Japanese)
