@@ -27,7 +27,7 @@
     - Aボタン連打（RepeatA）
     - 簡易マクロ（SimpleMacro）
 - [ポケモンソード・シールドプラグイン](https://github.com/Almtr/joycontrol-plugins/wiki/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%89%E3%83%BB%E3%82%B7%E3%83%BC%E3%83%AB%E3%83%89%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3)
-    - 自動タマゴ孵化（HatchEggs）
-    - トーナメント周回（LoopBattleTower）
-    - バトルタワー周回（LoopTournament）
-    - ポケモンを逃がす（ReleasePokemons）
+    - [自動タマゴ孵化（HatchEggs）](https://github.com/Almtr/joycontrol-plugins/wiki/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%89%E3%83%BB%E3%82%B7%E3%83%BC%E3%83%AB%E3%83%89%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3#%E8%87%AA%E5%8B%95%E5%8D%B5%E5%AD%B5%E5%8C%96%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3hatcheggs-plugin)
+    - [バトルタワー周回（LoopBattleTower）](https://github.com/Almtr/joycontrol-plugins/wiki/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%89%E3%83%BB%E3%82%B7%E3%83%BC%E3%83%AB%E3%83%89%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3#%E3%83%90%E3%83%88%E3%83%AB%E3%82%BF%E3%83%AF%E3%83%BC%E5%91%A8%E5%9B%9E%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3loopbattletower-plugin)
+    - [トーナメント周回（LoopTournament）](https://github.com/Almtr/joycontrol-plugins/wiki/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%89%E3%83%BB%E3%82%B7%E3%83%BC%E3%83%AB%E3%83%89%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3#%E3%83%90%E3%83%88%E3%83%AB%E3%82%BF%E3%83%AF%E3%83%BC%E5%91%A8%E5%9B%9E%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3loopbattletower-plugin)
+    - [ポケモン自動逃がし（ReleasePokemons）](https://github.com/Almtr/joycontrol-plugins/wiki/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%89%E3%83%BB%E3%82%B7%E3%83%BC%E3%83%AB%E3%83%89%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3#%E3%83%90%E3%83%88%E3%83%AB%E3%82%BF%E3%83%AF%E3%83%BC%E5%91%A8%E5%9B%9E%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3loopbattletower-plugin)
