@@ -1,4 +1,4 @@
-# TimeSkipGlitch - BuyBargains Plugin
+# BuyBargains Plugin
 ## Usage:
 
 1. Run the script.
@@ -7,7 +7,7 @@
 $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/TimeSkipGlitch/BuyBargains.py
 ```
 
-# TimeSkipGlitch - GetBerries Plugin
+# GetBerries Plugin
 ## Usage:
 
 1. Run the script.
@@ -16,7 +16,7 @@ $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon
 $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/TimeSkipGlitch/GetBerries.py
 ```
 
-# TimeSkipGlitch - GetFeathers Plugin
+# GetFeathers Plugin
 ## Usage:
 
 1. Run the script.
@@ -25,7 +25,7 @@ $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon
 $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/TimeSkipGlitch/GetFeathers.py
 ```
 
-# TimeSkipGlitch - GetWatts Plugin
+# GetWatts Plugin
 ## Usage:
 
 1. Run the script.
@@ -34,7 +34,7 @@ $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon
 $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/TimeSkipGlitch/GetWatts.py
 ```
 
-# TimeSkipGlitch - TryLotoID Plugin
+# TryLotoID Plugin
 ## Usage:
 
 1. Run the script.
