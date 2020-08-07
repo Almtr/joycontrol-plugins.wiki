@@ -35,6 +35,14 @@
     - [Aボタン連打（RepeatA）](https://github.com/Almtr/joycontrol-plugins/wiki/%E3%83%A6%E3%83%BC%E3%83%86%E3%82%A3%E3%83%AA%E3%83%86%E3%82%A3%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3#a%E3%83%9C%E3%82%BF%E3%83%B3%E9%80%A3%E6%89%93repeata)
     - [簡易マクロ（SimpleMacro）](https://github.com/Almtr/joycontrol-plugins/wiki/%E3%83%A6%E3%83%BC%E3%83%86%E3%82%A3%E3%83%AA%E3%83%86%E3%82%A3%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3#%E7%B0%A1%E6%98%93%E3%83%9E%E3%82%AF%E3%83%ADsimplemacro)
 - [ポケモンソード・シールドプラグイン](https://github.com/Almtr/joycontrol-plugins/wiki/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%89%E3%83%BB%E3%82%B7%E3%83%BC%E3%83%AB%E3%83%89%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3)
+    - 日付変更バグ（TimeSkipGlitch）
+        - ほりだしもの自動購入（BuyInBargainShop）
+        - きのみ自動回収（GetBerries）
+        - ハネ自動回収（GetFeathers）
+        - ワット自動回収（GetWatts）
+        - 自動IDくじ（TryLotoID）
+    - マックスレイドバトル周回（AutoRaid）
+    - あまいミツとふしぎなアメの合成（CombineHoneyAndCandy）
     - [自動タマゴ孵化（HatchEggs）](https://github.com/Almtr/joycontrol-plugins/wiki/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%89%E3%83%BB%E3%82%B7%E3%83%BC%E3%83%AB%E3%83%89%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3#%E8%87%AA%E5%8B%95%E5%8D%B5%E5%AD%B5%E5%8C%96%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3hatcheggs-plugin)
     - [バトルタワー周回（LoopBattleTower）](https://github.com/Almtr/joycontrol-plugins/wiki/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%89%E3%83%BB%E3%82%B7%E3%83%BC%E3%83%AB%E3%83%89%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3#%E3%83%90%E3%83%88%E3%83%AB%E3%82%BF%E3%83%AF%E3%83%BC%E5%91%A8%E5%9B%9E%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3loopbattletower-plugin)
     - [トーナメント周回（LoopTournament）](https://github.com/Almtr/joycontrol-plugins/wiki/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%89%E3%83%BB%E3%82%B7%E3%83%BC%E3%83%AB%E3%83%89%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3#%E3%83%88%E3%83%BC%E3%83%8A%E3%83%A1%E3%83%B3%E3%83%88%E5%91%A8%E5%9B%9E%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3looptournament-plugin)
