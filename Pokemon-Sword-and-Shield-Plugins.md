@@ -1,3 +1,66 @@
+# TimeSkipGlitch - BuyBargains Plugin
+## Usage:
+
+1. Run the script.
+
+```sh
+$ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/TimeSkipGlitch/BuyBargains.py
+```
+
+# TimeSkipGlitch - GetBerries Plugin
+## Usage:
+
+1. Run the script.
+
+```sh
+$ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/TimeSkipGlitch/GetBerries.py
+```
+
+# TimeSkipGlitch - GetFeathers Plugin
+## Usage:
+
+1. Run the script.
+
+```sh
+$ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/TimeSkipGlitch/GetFeathers.py
+```
+
+# TimeSkipGlitch - GetWatts Plugin
+## Usage:
+
+1. Run the script.
+
+```sh
+$ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/TimeSkipGlitch/GetWatts.py
+```
+
+# TimeSkipGlitch - TryLotoID Plugin
+## Usage:
+
+1. Run the script.
+
+```sh
+$ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/TimeSkipGlitch/TryLotoID.py
+```
+
+# AutoRaid Plugin
+## Usage:
+
+1. Run the script.
+
+```sh
+$ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/AutoRaid.py
+```
+
+# CombineHoneyAndCandy Plugin
+## Usage:
+
+1. Run the script.
+
+```sh
+$ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/CombineHoneyAndCandy.py --plugin-options <Number of Honeys> <Number of Rare Candies>
+```
+
 # HatchEggs Plugin
 
 This plugin can automatically hatch up to max 960 eggs.
