@@ -68,10 +68,12 @@ $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon
 - A lot of Wishing Pieces
 - Set the "Send to Boxes" option to "Automatic"
 - Set the "Give Nicknames" option to "Don't give"
+- A Pokemon with only one move.
 
 ## Usage:
 
-Run the script in front of a Pokemon den.
+1. Have a Pokemon with only one move.
+1. Run the script in front of a Pokemon den.
 
 ```sh
 $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/AutoRaid.py
