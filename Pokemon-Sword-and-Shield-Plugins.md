@@ -88,6 +88,9 @@ $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon
 ```
 
 # CombineHoneyAndCandy Plugin
+
+This plugin automatically combines three Honey and a Rare Candy to create a Wishing Piece.
+
 ## Usage:
 
 1. Use the Cram-o-Matic to combine the three Honeys and a Rare Candy.
