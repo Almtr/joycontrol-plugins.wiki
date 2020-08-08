@@ -25,6 +25,7 @@ $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon
 
 # GetFeathers Plugin
 
+This plugin automatically collect feathers on the bridge in route 5.
 
 ## Usage:
 
