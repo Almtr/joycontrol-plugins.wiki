@@ -170,13 +170,13 @@ $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon
 
 # ReleasePokemons Plugin
 
-This plugin can release 30 Pokemon automatically.
+This plugin automatically release Pokemons in a specified number of boxes.
 
 ## Usage:
 
-1. Open the box with 30 Pokemons you want to release.
-1. Run the script.
+1. Open the box with Pokemons you want to release.
+1. Run the script specifing the number of boxes you want to release.
 
 ```sh
-$ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/ReleasePokemons.py
+$ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/ReleasePokemons.py --plugin-options <Number of boxes>
 ```
