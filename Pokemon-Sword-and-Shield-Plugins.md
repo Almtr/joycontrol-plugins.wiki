@@ -5,7 +5,7 @@ This plugin automatically buy items from the bargain shop in Stow on the Side.
 ## Usage:
 
 1. Play the online ranked battle to avoid time skip penalties.
-1. Go to Bargain Shop clerk in Stow on the Side.
+1. Go to Bargain Shop in Stow on the Side.
 1. Run the script in front of clerk.
 
 ```sh
