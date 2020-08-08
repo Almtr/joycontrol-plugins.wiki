@@ -63,7 +63,7 @@ $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon
 # AutoRaid Plugin
 ## Usage:
 
-1. Run the script.
+Run the script in front of a Pokemon den.
 
 ```sh
 $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/AutoRaid.py
@@ -72,7 +72,8 @@ $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon
 # CombineHoneyAndCandy Plugin
 ## Usage:
 
-1. Run the script.
+1. Use the Cram-o-Matic to combine the three Honeys and a Rare Candy.
+1. Run the script specifing the current number of Honey and Rare Candy.
 
 ```sh
 $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/CombineHoneyAndCandy.py --plugin-options <Number of Honeys> <Number of Rare Candies>
