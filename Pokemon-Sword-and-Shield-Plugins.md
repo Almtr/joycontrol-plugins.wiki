@@ -4,7 +4,7 @@ This plugin automatically buy items from the bargain shop in Stow on the Side.
 
 ## Usage:
 
-1. Play the online ranked battle to avoid time change penalties.
+1. Play the online ranked battle to avoid time skip penalties.
 1. Go to Bargain Shop clerk in Stow on the Side.
 1. Run the script in front of clerk.
 
@@ -18,7 +18,7 @@ This plugin automatically shake the tree and collect the berries.
 
 ## Usage:
 
-1. Play the online ranked battle to avoid time change penalties.
+1. Play the online ranked battle to avoid time skip penalties.
 1. Run the script in front of the tree.
 
 ```sh
@@ -31,7 +31,7 @@ This plugin automatically collect feathers on the bridge in route 5.
 
 ## Usage:
 
-1. Play the online ranked battle to avoid time change penalties.
+1. Play the online ranked battle to avoid time skip penalties.
 1. Go to a Pokemon Nursery in Route 5.
 1. Run the script.
 
@@ -42,7 +42,7 @@ $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon
 # GetWatts Plugin
 ## Usage:
 
-1. Play the online ranked battle to avoid time change penalties.
+1. Play the online ranked battle to avoid time skip penalties.
 1. Active a Pokemon den using a Wishing Piece.
 1. Run the script.
 
@@ -53,7 +53,7 @@ $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon
 # TryLotoID Plugin
 ## Usage:
 
-1. Play the online ranked battle to avoid time change penalties.
+1. Play the online ranked battle to avoid time skip penalties.
 1. Run the script in front of Rotomi in Pokemon Center.
 
 ```sh
