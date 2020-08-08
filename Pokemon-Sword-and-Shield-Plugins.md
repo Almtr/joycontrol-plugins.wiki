@@ -61,6 +61,12 @@ $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon
 ```
 
 # AutoRaid Plugin
+
+## Requirements:
+
+- A lot of Pokemon Balls
+- A lot of Wishing Pieces
+
 ## Usage:
 
 Run the script in front of a Pokemon den.
