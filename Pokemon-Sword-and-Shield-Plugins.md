@@ -1,7 +1,8 @@
 # BuyBargains Plugin
 ## Usage:
 
-1. Run the script.
+1. Go to Bargain Shop clerk in Stow on the Side.
+1. Run the script in front of clerk.
 
 ```sh
 $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/TimeSkipGlitch/BuyBargains.py
