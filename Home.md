@@ -11,13 +11,13 @@
     - [SimpleMacro](https://github.com/Almtr/joycontrol-plugins/wiki/Utility-Plugins#simplemacro)
 - [Pokemon Sword and Shield Plugins](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins)
     - TimeSkipGlitch
-        - BuyBargains
-        - GetBerries
-        - GetFeathers
-        - GetWatts
-        - TryLotoID
-    - AutoRaid
-    - CombineHoneyAndCandy
+        - [BuyBargains](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#buybargains-plugin)
+        - [GetBerries](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#getberries-plugin)
+        - [GetFeathers](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#getfeathers-plugin)
+        - [GetWatts](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#getwatts-plugin)
+        - [TryLotoID](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#trylotoid-plugin)
+    - [AutoRaid](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#autoraid-plugin)
+    - [CombineHoneyAndCandy](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#combinehoneyandcandy-plugin)
     - [HatchEggs](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#hatcheggs-plugin)
     - [LoopBattleTower](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#loopbattletower-plugin)
     - [LoopTournament](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#looptournament-plugin)
