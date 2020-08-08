@@ -12,9 +12,12 @@ $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon
 ```
 
 # GetBerries Plugin
+
+This plugin automatically shake the tree and collect the berries.
+
 ## Usage:
 
-1. Run the script.
+Run the script in front of the tree.
 
 ```sh
 $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/TimeSkipGlitch/GetBerries.py
