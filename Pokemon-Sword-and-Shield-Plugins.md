@@ -1,4 +1,7 @@
 # BuyBargains Plugin
+
+This plugin automatically buy items from the bargain shop in Stow on the Side.
+
 ## Usage:
 
 1. Go to Bargain Shop clerk in Stow on the Side.
