@@ -66,6 +66,8 @@ $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon
 
 - A lot of Pokemon Balls
 - A lot of Wishing Pieces
+- Set the "Send to Boxes" option to "Automatic"
+- Set the "Give Nicknames" option to "Don't give"
 
 ## Usage:
 
