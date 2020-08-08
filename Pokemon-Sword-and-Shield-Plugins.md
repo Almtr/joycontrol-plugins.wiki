@@ -40,6 +40,9 @@ $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon
 ```
 
 # GetWatts Plugin
+
+This plugin automatically collect watts.
+
 ## Usage:
 
 1. Play the online ranked battle to avoid time skip penalties.
@@ -61,6 +64,8 @@ $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon
 ```
 
 # AutoRaid Plugin
+
+This plugin automatically conduct Max Raid Battles.
 
 ## Requirements:
 
