@@ -24,8 +24,11 @@ $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon
 ```
 
 # GetFeathers Plugin
+
+
 ## Usage:
 
+1. Go to a Pokemon Nursery in Route 5.
 1. Run the script.
 
 ```sh
@@ -84,7 +87,7 @@ This plugin can automatically hatch up to max 960 eggs.
 1. Disconnect from the Internet.
 1. Empty a pokemon box.
 1. Have a Pokemon With "Flame Body".
-1. Go to Nurserie in Wild Area.
+1. Go to a Pokemon Nursery in Wild Area.
 1. Run the script.
 
 ```sh
