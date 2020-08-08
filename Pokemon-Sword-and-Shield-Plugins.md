@@ -54,6 +54,9 @@ $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon
 ```
 
 # TryLotoID Plugin
+
+This plugin automatically tries the Loto-ID.
+
 ## Usage:
 
 1. Play the online ranked battle to avoid time skip penalties.
