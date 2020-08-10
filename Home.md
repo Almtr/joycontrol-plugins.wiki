@@ -22,6 +22,7 @@
     - [LoopBattleTower](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#loopbattletower-plugin)
     - [LoopTournament](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#looptournament-plugin)
     - [ReleasePokemons](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#releasepokemons-plugin)
+    - SkipDays
 
 ## 目次
 
@@ -47,3 +48,4 @@
     - [バトルタワー周回（LoopBattleTower）](https://github.com/Almtr/joycontrol-plugins/wiki/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%89%E3%83%BB%E3%82%B7%E3%83%BC%E3%83%AB%E3%83%89%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3#%E3%83%90%E3%83%88%E3%83%AB%E3%82%BF%E3%83%AF%E3%83%BC%E5%91%A8%E5%9B%9E%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3loopbattletower-plugin)
     - [トーナメント周回（LoopTournament）](https://github.com/Almtr/joycontrol-plugins/wiki/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%89%E3%83%BB%E3%82%B7%E3%83%BC%E3%83%AB%E3%83%89%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3#%E3%83%88%E3%83%BC%E3%83%8A%E3%83%A1%E3%83%B3%E3%83%88%E5%91%A8%E5%9B%9E%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3looptournament-plugin)
     - [ポケモン自動逃がし（ReleasePokemons）](https://github.com/Almtr/joycontrol-plugins/wiki/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%89%E3%83%BB%E3%82%B7%E3%83%BC%E3%83%AB%E3%83%89%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3#%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E8%87%AA%E5%8B%95%E9%80%83%E3%81%8C%E3%81%97%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3releasepokemons-plugin)
+    - 乱数調整用の日数消費（SkipDays）
