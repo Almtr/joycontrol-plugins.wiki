@@ -15,7 +15,7 @@ $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon
 # ChangeRaidPokemon Plugin
 
 This plugin shuffles the Pokemon infinitely in the Max Raid Battle.  
-It resets every three days so you can use it to find the seed value.
+It resets every three days so you can use it to find the seed value for Pokemon RNG.
 
 ## Requirements:
 
@@ -120,6 +120,29 @@ This plugin automatically combines three Honey and a Rare Candy to create a Wish
 
 ```sh
 $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/CombineHoneyAndCandy.py --plugin-options <Number of Honeys> <Number of Rare Candies>
+```
+
+# DistributeRaid Plugin
+
+This plugin distributes a Pokemon in max raid battle.
+1. Set a password to join the Raid Battle and wait for 1 minute.
+1. After 1 minute, start the raid battle and reset the game immediately.
+1. Repeat the above.
+
+## Usage:
+
+1. Save the game in front of the Pokemon den you want to distribute.
+1. Open the "Home" menu and close the game.
+1. Run the script.
+
+```sh
+$ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/DistributeRaid.py --plugin-options <8-digit link code>
+```
+
+If you want to boot from backup, specify "backup".
+
+```sh
+$ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/DistributeRaid.py --plugin-options <8-digit link code> backup
 ```
 
 # HatchEggs Plugin
