@@ -12,7 +12,7 @@
 - [Pokemon Sword and Shield Plugins](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins)
     - TimeSkipGlitch
         - [BuyBargains](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#buybargains-plugin)
-        - ChangeRaidPokemon
+        - [ChangeRaidPokemon](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#changeraidpokemon-plugin)
         - [GetBerries](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#getberries-plugin)
         - [GetFeathers](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#getfeathers-plugin)
         - [GetWatts](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#getwatts-plugin)
