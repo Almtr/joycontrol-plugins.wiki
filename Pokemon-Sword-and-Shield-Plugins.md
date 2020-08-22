@@ -12,6 +12,28 @@ This plugin automatically buy items from the bargain shop in Stow on the Side.
 $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/TimeSkipGlitch/BuyBargains.py
 ```
 
+# ChangeRaidPokemon Plugin
+
+This plugin shuffles the Pokemon infinitely in the Max Raid Battle.  
+It resets every three days so you can use it to find the seed value.
+
+## Requirements:
+
+- The date on the Nintendo switch must not be 29, 30, or 31 days.
+- The date format is YYYY/MM/DD (e.g. 2020/08/20).  
+  If the date format is different, change the language of the Nintendo switch to Japanese, Chinese, or Korean.
+
+## Usage:
+
+1. Active a Pokemon den using a Wishing Piece.
+1. Get a watt.
+1. Save the game.
+1. Run the script in front of a Pokemon den.
+
+```sh
+$ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/TimeSkipGlitch/ChangeRaidPokemon.py
+```
+
 # GetBerries Plugin
 
 This plugin automatically shake the tree and collect the berries.
