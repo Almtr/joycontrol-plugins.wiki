@@ -19,7 +19,7 @@
         - [TryLotoID](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#trylotoid-plugin)
     - [AutoRaid](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#autoraid-plugin)
     - [CombineHoneyAndCandy](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#combinehoneyandcandy-plugin)
-    - DistributeRaid
+    - [DistributeRaid](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#distributeraid-plugin)
     - [HatchEggs](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#hatcheggs-plugin)
     - [LoopBattleTower](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#loopbattletower-plugin)
     - [LoopTournament](https://github.com/Almtr/joycontrol-plugins/wiki/Pokemon-Sword-and-Shield-Plugins#looptournament-plugin)
