@@ -125,7 +125,7 @@ $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon
 # DistributeRaid Plugin
 
 This plugin distributes a Pokemon in max raid battle.
-1. Set a password to join the Raid Battle and wait for 1 minute.
+1. Set a password (link code) to join the Raid Battle and wait for 1 minute.
 1. After 1 minute, start the raid battle and reset the game immediately.
 1. Repeat the above.
 
