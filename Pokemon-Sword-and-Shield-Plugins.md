@@ -17,6 +17,8 @@ $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon
 This plugin shuffles the Pokemon infinitely in the Max Raid Battle.  
 It resets every three days so you can use it to find the seed value for Pokemon RNG.
 
+This plugin was created by [Zobio](https://github.com/Zobio).
+
 ## Requirements:
 
 - The date on the Nintendo switch must not be 29, 30, or 31 days.
@@ -129,6 +131,8 @@ This plugin distributes a Pokemon in max raid battle.
 1. After 1 minute, start the raid battle and reset the game immediately.
 1. Repeat the above.
 
+This plugin was created by [Zobio](https://github.com/Zobio).
+
 ## Usage:
 
 1. Save the game in front of the Pokemon den you want to distribute.
@@ -228,7 +232,8 @@ $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon
 
 # SkipDays Plugin
 
-This plugin advances the number of days specified for the Pokemon RNG.
+This plugin advances the number of days specified for the Pokemon RNG.  
+This plugin was created by [Zobio](https://github.com/Zobio).
 
 ## Requirements:
 
