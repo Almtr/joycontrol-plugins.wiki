@@ -225,3 +225,23 @@ This plugin automatically release Pokemons in a specified number of boxes.
 ```sh
 $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/ReleasePokemons.py --plugin-options <Number of boxes>
 ```
+
+# SkipDays Plugin
+
+This plugin advances the number of days specified for the Pokemon RNG.
+
+## Requirements:
+
+- The date on the Nintendo Switch is the first day of the month with 31 days.
+- The date format is YYYY/MM/DD (e.g. 2020/08/01).  
+  If the date format is different, change the language of the Nintendo switch to Japanese, Chinese, or Korean.
+
+## Usage:
+
+1. Open the "Home > System Settings > System > Date and Time"
+1. Place the cursor on the bottom "Date and Time".
+1. Run the script specifying the number of days you want to advance.
+
+```sh
+$ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/ReleasePokemons.py --plugin-options <days>
+```
