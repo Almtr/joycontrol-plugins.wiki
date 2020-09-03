@@ -248,5 +248,5 @@ This plugin was created by [Zobio](https://github.com/Zobio).
 1. Run the script specifying the number of days you want to advance.
 
 ```sh
-$ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/ReleasePokemons.py --plugin-options <days>
+$ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon-swsh/SkipDays.py --plugin-options <days>
 ```
