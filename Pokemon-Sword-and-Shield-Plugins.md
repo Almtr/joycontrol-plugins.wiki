@@ -235,6 +235,10 @@ $ sudo joycontrol-pluginloader -r <Switch Bluetooth Mac address> plugins/pokemon
 This plugin advances the number of days specified for the Pokemon RNG.  
 This plugin was created by [Zobio](https://github.com/Zobio).
 
+## Notice:
+
+This plugin is possible that cause missing input. It's not recommended if you need to advance many days for the Pokemon RNG.
+
 ## Requirements:
 
 - The date on the Nintendo Switch is the first day of the month with 31 days.
